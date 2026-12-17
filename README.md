@@ -1,6 +1,6 @@
-# Flutter RE Workspace
+# WhatTheFlutter - a Flutter RE Workspace
 
-Python 3.10+, Android USB Frida server matching host Frida, authorised test applications only.
+Python 3.10+, Android USB Frida server matching host Frida.
 
 ```sh
 python -m venv .venv
@@ -15,4 +15,4 @@ Verify the recovered addresses against the exact loaded ELF and its disassembly 
 
 Enter a running process name or PID in the target field, F4 attaches, F2 traces the selected function, F3 removes its hook, F5 refreshes hit counts and observed edges, F6 detaches. No argument decoding or function invocation. Edges reflect nesting of hooked functions, not a complete call graph; async and unwinding may distort edges. Counts persist across sessions. Search is capped at 5000 results; metadata preview at 20000 characters per file. Zero hits means not observed, not necessarily unexecuted. Export JSON and run ghidra_import.py in Ghidra Script Manager after importing the same ELF. The importer adds comments, not replacement decompiler output. Use a copy of your Ghidra project.
 
-This is an initial implementation, not validated against real device or actual Jadart/Blutter output. 
+And yes, this is vibe coded. YMMV wildly. Sue me :3
